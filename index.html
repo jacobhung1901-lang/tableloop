@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>TableLoop Menu</title>
+  <link rel="stylesheet" href="./menu.css">
+  <script type="module" src="./menu.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1 id="restaurant">Menu</h1>
+      <p id="menu-status" role="status">Loading menu…</p>
+    </header>
+    <div id="menu"></div>
+    <section id="loyalty" hidden aria-labelledby="loyalty-title">
+      <h2 id="loyalty-title">Join the loyalty programme</h2>
+      <p id="offer"></p>
+      <form id="join">
+        <div id="name-field" hidden>
+          <label for="name">Full name</label>
+          <input id="name" autocomplete="name" maxlength="120" required disabled>
+        </div>
+        <div id="email-field">
+          <label for="email">Email address</label>
+          <input id="email" type="email" autocomplete="email" required>
+        </div>
+        <button id="submit">Email me a sign-in link</button>
+      </form>
+      <button type="button" id="sign-out" hidden>Sign out</button>
+      <p id="join-status" role="status"></p>
+    </section>
+  </main>
+</body>
+</html>

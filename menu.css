@@ -1,0 +1,26 @@
+:root {
+  color-scheme: light;
+  font: 100%/1.55 system-ui, sans-serif;
+  background: #f8f6ef;
+  color: #242a20;
+}
+body { margin: 0; }
+main { max-width: 42rem; margin: auto; padding: clamp(1rem, 5vw, 3rem); }
+h1, h2 { font-family: Georgia, serif; line-height: 1.12; }
+h1 { font-size: clamp(2.75rem, 8vw, 4.5rem); margin: 0 0 1rem; }
+h2 { font-size: 1.75rem; }
+section { margin-block: 2rem; }
+ul { list-style: none; padding: 0; }
+li { border-top: 1px solid #d6d8ce; padding-block: .85rem; }
+li p { margin: .25rem 0 0; }
+.item { display: flex; justify-content: space-between; gap: 1rem; }
+.price { white-space: nowrap; }
+#loyalty { background: #e8eddf; border-radius: 1rem; padding: 1.5rem; }
+#loyalty h2 { margin-top: 0; }
+label { display: block; font-weight: 600; margin-top: .75rem; }
+input, button { box-sizing: border-box; font: inherit; padding: .65rem .85rem; border-radius: .4rem; }
+input { width: 100%; border: 1px solid #738068; background: #fff; }
+button { margin-top: 1rem; background: #304331; color: #fff; border: 1px solid transparent; cursor: pointer; }
+button:disabled { opacity: .65; cursor: wait; }
+#join-status { overflow-wrap: anywhere; }
+#join-status:empty { display: none; }
